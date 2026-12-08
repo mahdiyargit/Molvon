@@ -4,7 +4,10 @@
     <EnableDynamicLoading>true</EnableDynamicLoading>
     <TargetExt>.rhp</TargetExt>
     <Version>0.1.0</Version>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
     <Title>Molvon</Title>
+    <Company>Mahdiyar</Company>
+    <Copyright>Copyright © 2026 Mahdiyar</Copyright>
     <Description>Molvon for Grasshopper 2.</Description>
   </PropertyGroup>
   <ItemGroup>
