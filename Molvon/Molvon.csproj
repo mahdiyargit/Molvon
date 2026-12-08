@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFrameworks>net8.0;net48</TargetFrameworks>
+    <EnableDynamicLoading>true</EnableDynamicLoading>
+    <TargetExt>.rhp</TargetExt>
+    <Version>0.1.0</Version>
+    <Title>Molvon</Title>
+    <Description>Molvon for Grasshopper 2.</Description>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Grasshopper2" Version="9.0.26279.6303-beta" ExcludeAssets="runtime" />
+  </ItemGroup>
+</Project>
