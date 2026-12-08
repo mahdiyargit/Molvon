@@ -13,4 +13,26 @@
   <ItemGroup>
     <PackageReference Include="Grasshopper2" Version="9.0.26279.6303-beta" ExcludeAssets="runtime" />
   </ItemGroup>
+  <Target Name="BuildYakPackage" AfterTargets="DispatchToInnerBuilds" Condition="'$(BuildYakPackage)' == 'true'">
+    <PropertyGroup>
+      <YakExecutable Condition="'$(YakExecutable)' == '' and $([MSBuild]::IsOSPlatform('Windows'))">$(ProgramW6432)\Rhino 9\System\Yak.exe</YakExecutable>
+      <YakExecutable Condition="'$(YakExecutable)' == '' and $([MSBuild]::IsOSPlatform('OSX'))">/Applications/Rhino 9.app/Contents/Resources/bin/yak</YakExecutable>
+      <YakDirectory>$(MSBuildProjectDirectory)/obj/yak/$(Configuration)</YakDirectory>
+    </PropertyGroup>
+    <Error Condition="!Exists('$(YakExecutable)')" Text="Yak was not found. Set YakExecutable to the Rhino 9 Yak executable." />
+    <RemoveDir Directories="$(YakDirectory)" />
+    <MakeDir Directories="$(YakDirectory)" />
+    <ItemGroup>
+      <YakPayload Include="$(OutputPath)**/*.rhp;$(OutputPath)**/*.dll;$(OutputPath)**/*.json" />
+    </ItemGroup>
+    <Copy SourceFiles="@(YakPayload)" DestinationFiles="@(YakPayload->'$(YakDirectory)/%(RecursiveDir)%(Filename)%(Extension)')" />
+    <Copy SourceFiles="$(MSBuildProjectDirectory)/../manifest.yml;$(MSBuildProjectDirectory)/../LICENSE" DestinationFolder="$(YakDirectory)" />
+    <Exec Command="&quot;$(YakExecutable)&quot; build --platform any" WorkingDirectory="$(YakDirectory)" />
+    <ItemGroup>
+      <YakPackage Include="$(YakDirectory)/*.yak" />
+    </ItemGroup>
+    <Copy SourceFiles="@(YakPackage)" DestinationFolder="$(OutputPath)" />
+    <RemoveDir Directories="$(YakDirectory)" />
+    <Message Importance="high" Text="Yak package: @(YakPackage->'$(OutputPath)%(Filename)%(Extension)')" />
+  </Target>
 </Project>

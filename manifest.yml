@@ -1,0 +1,6 @@
+name: molvon
+version: $version
+authors:
+  - Mahdiyar
+description: Molvon for Grasshopper 2.
+url: https://molvon.com
