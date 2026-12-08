@@ -12,6 +12,10 @@
   </PropertyGroup>
   <ItemGroup>
     <PackageReference Include="Grasshopper2" Version="9.0.26279.6303-beta" ExcludeAssets="runtime" />
+    <Reference Include="MathNet.Numerics">
+      <HintPath>$(ProgramW6432)\Rhino 9\Plug-ins\Grasshopper2\$(TargetFramework)\MathNet.Numerics.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
   </ItemGroup>
   <Target Name="BuildYakPackage" AfterTargets="DispatchToInnerBuilds" Condition="'$(BuildYakPackage)' == 'true'">
     <PropertyGroup>
