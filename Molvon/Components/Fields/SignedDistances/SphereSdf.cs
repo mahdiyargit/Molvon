@@ -10,7 +10,7 @@ namespace Molvon.Components.Fields.SignedDistances
         private readonly Sphere shape;
         public override string Name => "Sphere SDF";
         public SphereSdf(Sphere shape) => this.shape = shape;
-        public SphereSdf(IReader reader) : this(reader.Sphere("Shape")) { }
+        public SphereSdf(IReader reader) : this(reader.Sphere("Shape")) {}
         public override void Store(IWriter writer) => writer.Sphere("Shape", shape);
         public override double Sample(Point3d point, out Point3d closest, bool includeClosest = true, bool signed = true)
         {

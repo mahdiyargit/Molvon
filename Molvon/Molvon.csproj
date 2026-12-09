@@ -17,6 +17,11 @@
       <Private>false</Private>
     </Reference>
   </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Components\Utilities\Cities\Cities.tsv" />
+    <None Update="Components\Utilities\Cities\GeoNames.txt" TargetPath="Data\GeoNames.txt" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <None Update="Components\Utilities\Cities\CityLocation.spec" TargetPath="Documentation\English\Specs\CityLocation.spec" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+  </ItemGroup>
   <Target Name="BuildYakPackage" AfterTargets="DispatchToInnerBuilds" Condition="'$(BuildYakPackage)' == 'true'">
     <PropertyGroup>
       <YakExecutable Condition="'$(YakExecutable)' == '' and $([MSBuild]::IsOSPlatform('Windows'))">$(ProgramW6432)\Rhino 9\System\Yak.exe</YakExecutable>
@@ -27,7 +32,7 @@
     <RemoveDir Directories="$(YakDirectory)" />
     <MakeDir Directories="$(YakDirectory)" />
     <ItemGroup>
-      <YakPayload Include="$(OutputPath)**/*.rhp;$(OutputPath)**/*.dll;$(OutputPath)**/*.json" />
+      <YakPayload Include="$(OutputPath)**/*.rhp;$(OutputPath)**/*.dll;$(OutputPath)**/*.json;$(OutputPath)**/*.spec;$(OutputPath)**/*.txt" />
     </ItemGroup>
     <Copy SourceFiles="@(YakPayload)" DestinationFiles="@(YakPayload->'$(YakDirectory)/%(RecursiveDir)%(Filename)%(Extension)')" />
     <Copy SourceFiles="$(MSBuildProjectDirectory)/../manifest.yml;$(MSBuildProjectDirectory)/../LICENSE" DestinationFolder="$(YakDirectory)" />

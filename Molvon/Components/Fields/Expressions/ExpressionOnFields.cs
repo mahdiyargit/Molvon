@@ -1,10 +1,10 @@
-using System;
 using System.Collections.Generic;
 using System.Linq;
-using Grasshopper2;
+using System;
 using Grasshopper2.Expressions;
 using Grasshopper2.Parameters.Standard;
 using Grasshopper2.Types.Fields;
+using Grasshopper2;
 using GrasshopperIO;
 using Rhino.Geometry;
 namespace Molvon.Components.Fields.Expressions
@@ -38,7 +38,7 @@ namespace Molvon.Components.Fields.Expressions
             this.fields = (Field[])fields.Clone();
             this.names = (string[])names.Clone();
         }
-        public ExpressionOnFields(IReader reader) : this(reader.StorableArray<Field>("Fields"), reader.StringArray("Names"), reader.String("Expression")) { }
+        public ExpressionOnFields(IReader reader) : this(reader.StorableArray<Field>("Fields"), reader.StringArray("Names"), reader.String("Expression")) {}
         public override void Store(IWriter writer)
         {
             writer.StorableArray("Fields", fields);

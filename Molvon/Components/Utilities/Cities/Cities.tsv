@@ -1,0 +1,130 @@
+GeoNamesId	City	CountryCode	Country	Latitude	Longitude	TimeZoneId	StandardUtcOffsetHours	Aliases	WindowsTimeZoneId
+3435910	Buenos Aires	AR	Argentina	-34.61315	-58.37723	America/Argentina/Buenos_Aires	-3.0		Argentina Standard Time
+2078025	Adelaide	AU	Australia	-34.92866	138.59863	Australia/Adelaide	9.5		Cen. Australia Standard Time
+2174003	Brisbane	AU	Australia	-27.46794	153.02809	Australia/Brisbane	10.0		E. Australia Standard Time
+2172517	Canberra	AU	Australia	-35.28346	149.12807	Australia/Sydney	10.0		AUS Eastern Standard Time
+2073124	Darwin	AU	Australia	-12.46113	130.84185	Australia/Darwin	9.5		AUS Central Standard Time
+2163355	Hobart	AU	Australia	-42.87936	147.32941	Australia/Hobart	10.0		Tasmania Standard Time
+2158177	Melbourne	AU	Australia	-37.814	144.96332	Australia/Melbourne	10.0		AUS Eastern Standard Time
+2063523	Perth	AU	Australia	-31.95224	115.8614	Australia/Perth	8.0		W. Australia Standard Time
+2147714	Sydney	AU	Australia	-33.86785	151.20732	Australia/Sydney	10.0		AUS Eastern Standard Time
+2761369	Vienna	AT	Austria	48.20849	16.37208	Europe/Vienna	1.0		W. Europe Standard Time
+1185241	Dhaka	BD	Bangladesh	23.7104	90.40744	Asia/Dhaka	6.0		Bangladesh Standard Time
+2800866	Brussels	BE	Belgium	50.85045	4.34878	Europe/Brussels	1.0		Romance Standard Time
+3469058	Brasilia	BR	Brazil	-15.77972	-47.92972	America/Sao_Paulo	-3.0	Brasília	E. South America Standard Time
+3451190	Rio de Janeiro	BR	Brazil	-22.90642	-43.18223	America/Sao_Paulo	-3.0		E. South America Standard Time
+3448439	Sao Paulo	BR	Brazil	-23.5475	-46.63611	America/Sao_Paulo	-3.0	São Paulo	E. South America Standard Time
+5913490	Calgary	CA	Canada	51.05011	-114.08529	America/Edmonton	-6.0		Mountain Standard Time
+5946768	Edmonton	CA	Canada	53.55014	-113.46871	America/Edmonton	-6.0		Mountain Standard Time
+6324729	Halifax	CA	Canada	44.64269	-63.57688	America/Halifax	-4.0		Atlantic Standard Time
+6058560	London	CA	Canada	42.98339	-81.23304	America/Toronto	-5.0		Eastern Standard Time
+6077243	Montreal	CA	Canada	45.50884	-73.58781	America/Toronto	-5.0	Montréal	Eastern Standard Time
+6094817	Ottawa	CA	Canada	45.41117	-75.69812	America/Toronto	-5.0		Eastern Standard Time
+6325494	Quebec	CA	Canada	46.81228	-71.21454	America/Toronto	-5.0	Quebec City|Québec	Eastern Standard Time
+6119109	Regina	CA	Canada	50.45008	-104.6178	America/Regina	-6.0		Canada Central Standard Time
+6141256	Saskatoon	CA	Canada	52.13238	-106.66892	America/Regina	-6.0		Canada Central Standard Time
+6324733	St. John's	CA	Canada	47.56494	-52.70931	America/St_Johns	-3.5		Newfoundland Standard Time
+6167865	Toronto	CA	Canada	43.65333	-79.38389	America/Toronto	-5.0		Eastern Standard Time
+6173331	Vancouver	CA	Canada	49.24966	-123.11934	America/Vancouver	-7.0		Pacific Standard Time
+6174041	Victoria	CA	Canada	48.4359	-123.35155	America/Vancouver	-7.0		Pacific Standard Time
+6180550	Whitehorse	CA	Canada	60.71611	-135.05375	America/Whitehorse	-7.0		Yukon Standard Time
+6183235	Winnipeg	CA	Canada	49.8844	-97.14704	America/Winnipeg	-5.0		Central Standard Time
+6185377	Yellowknife	CA	Canada	62.45411	-114.37248	America/Edmonton	-6.0		Mountain Standard Time
+3871336	Santiago	CL	Chile	-33.45694	-70.64827	America/Santiago	-4.0		Pacific SA Standard Time
+1816670	Beijing	CN	China	39.9075	116.39723	Asia/Shanghai	8.0		China Standard Time
+1809858	Guangzhou	CN	China	23.11667	113.25	Asia/Shanghai	8.0		China Standard Time
+1796236	Shanghai	CN	China	31.22222	121.45806	Asia/Shanghai	8.0		China Standard Time
+3688689	Bogota	CO	Colombia	4.60971	-74.08175	America/Bogota	-5.0	Bogotá	SA Pacific Standard Time
+3067696	Prague	CZ	Czechia	50.08804	14.42076	Europe/Prague	1.0		Central Europe Standard Time
+2618425	Copenhagen	DK	Denmark	55.67594	12.56553	Europe/Copenhagen	1.0		Romance Standard Time
+360630	Cairo	EG	Egypt	30.06263	31.24967	Africa/Cairo	2.0		Egypt Standard Time
+344979	Addis Ababa	ET	Ethiopia	9.02497	38.74689	Africa/Addis_Ababa	3.0		E. Africa Standard Time
+2198148	Suva	FJ	Fiji	-18.13683	178.42531	Pacific/Fiji	12.0		Fiji Standard Time
+658225	Helsinki	FI	Finland	60.16952	24.93545	Europe/Helsinki	2.0		FLE Standard Time
+2996944	Lyon	FR	France	45.74906	4.84789	Europe/Paris	1.0		Romance Standard Time
+2988507	Paris	FR	France	48.85341	2.3488	Europe/Paris	1.0		Romance Standard Time
+2950159	Berlin	DE	Germany	52.52437	13.41053	Europe/Berlin	1.0		W. Europe Standard Time
+2925533	Frankfurt am Main	DE	Germany	50.11552	8.68417	Europe/Berlin	1.0	Frankfurt	W. Europe Standard Time
+2867714	Munich	DE	Germany	48.13743	11.57549	Europe/Berlin	1.0	Muenchen|München	W. Europe Standard Time
+264371	Athens	GR	Greece	37.98376	23.72784	Europe/Athens	2.0		GTB Standard Time
+1819729	Hong Kong	HK	Hong Kong	22.27832	114.17469	Asia/Hong_Kong	8.0		China Standard Time
+3413829	Reykjavik	IS	Iceland	64.13548	-21.89541	Atlantic/Reykjavik	0.0	Reykjavík	Greenwich Standard Time
+1277333	Bengaluru	IN	India	12.97194	77.59369	Asia/Kolkata	5.5	Bangalore	India Standard Time
+1264527	Chennai	IN	India	13.08784	80.27847	Asia/Kolkata	5.5		India Standard Time
+1275004	Kolkata	IN	India	22.56263	88.36304	Asia/Kolkata	5.5		India Standard Time
+1275339	Mumbai	IN	India	19.07283	72.88261	Asia/Kolkata	5.5		India Standard Time
+1273294	New Delhi	IN	India	28.65195	77.23149	Asia/Kolkata	5.5	Delhi	India Standard Time
+1642911	Jakarta	ID	Indonesia	-6.21462	106.84513	Asia/Jakarta	7.0		SE Asia Standard Time
+418863	Isfahan	IR	Iran	32.65246	51.67462	Asia/Tehran	3.5	Esfahan	Iran Standard Time
+124665	Mashhad	IR	Iran	36.29807	59.60567	Asia/Tehran	3.5		Iran Standard Time
+115019	Shiraz	IR	Iran	29.61031	52.53113	Asia/Tehran	3.5		Iran Standard Time
+113646	Tabriz	IR	Iran	38.08	46.2919	Asia/Tehran	3.5		Iran Standard Time
+112931	Tehran	IR	Iran	35.69439	51.42151	Asia/Tehran	3.5	Teheran	Iran Standard Time
+2964574	Dublin	IE	Ireland	53.33306	-6.24889	Europe/Dublin	0.0		GMT Standard Time
+293397	Tel Aviv	IL	Israel	32.08088	34.78057	Asia/Jerusalem	2.0		Israel Standard Time
+3173435	Milan	IT	Italy	45.46427	9.18951	Europe/Rome	1.0		W. Europe Standard Time
+3169070	Rome	IT	Italy	41.89193	12.51133	Europe/Rome	1.0		W. Europe Standard Time
+1853909	Osaka	JP	Japan	34.69379	135.50107	Asia/Tokyo	9.0		Tokyo Standard Time
+1850147	Tokyo	JP	Japan	35.6895	139.69171	Asia/Tokyo	9.0		Tokyo Standard Time
+250441	Amman	JO	Jordan	31.95522	35.94503	Asia/Amman	3.0		Jordan Standard Time
+184745	Nairobi	KE	Kenya	-1.28333	36.81667	Africa/Nairobi	3.0		E. Africa Standard Time
+1735161	Kuala Lumpur	MY	Malaysia	3.1412	101.68653	Asia/Kuala_Lumpur	8.0		Singapore Standard Time
+4005539	Guadalajara	MX	Mexico	20.67738	-103.34749	America/Mexico_City	-6.0		Central Standard Time (Mexico)
+3530597	Mexico City	MX	Mexico	19.42847	-99.12766	America/Mexico_City	-6.0		Central Standard Time (Mexico)
+2553604	Casablanca	MA	Morocco	33.58831	-7.61138	Africa/Casablanca	0.0		Morocco Standard Time
+1283240	Kathmandu	NP	Nepal	27.70169	85.3206	Asia/Kathmandu	5.75		Nepal Standard Time
+2193733	Auckland	NZ	New Zealand	-36.84853	174.76349	Pacific/Auckland	12.0		New Zealand Standard Time
+2179537	Wellington	NZ	New Zealand	-41.28664	174.77557	Pacific/Auckland	12.0		New Zealand Standard Time
+2332459	Lagos	NG	Nigeria	6.45407	3.39467	Africa/Lagos	1.0		W. Central Africa Standard Time
+3143244	Oslo	NO	Norway	59.91273	10.74609	Europe/Oslo	1.0		W. Europe Standard Time
+1176615	Islamabad	PK	Pakistan	33.72148	73.04329	Asia/Karachi	5.0		Pakistan Standard Time
+1174872	Karachi	PK	Pakistan	24.8608	67.0104	Asia/Karachi	5.0		Pakistan Standard Time
+3936456	Lima	PE	Peru	-12.04318	-77.02824	America/Lima	-5.0		SA Pacific Standard Time
+1701668	Manila	PH	Philippines	14.6042	120.9822	Asia/Manila	8.0		Singapore Standard Time
+756135	Warsaw	PL	Poland	52.22977	21.01178	Europe/Warsaw	1.0		Central European Standard Time
+2267057	Lisbon	PT	Portugal	38.72509	-9.1498	Europe/Lisbon	0.0		GMT Standard Time
+290030	Doha	QA	Qatar	25.28545	51.53096	Asia/Qatar	3.0		Arab Standard Time
+683506	Bucharest	RO	Romania	44.43225	26.10626	Europe/Bucharest	2.0		GTB Standard Time
+524901	Moscow	RU	Russia	55.75204	37.61781	Europe/Moscow	3.0		Russian Standard Time
+498817	Saint Petersburg	RU	Russia	59.93863	30.31413	Europe/Moscow	3.0		Russian Standard Time
+105343	Jeddah	SA	Saudi Arabia	21.49012	39.18624	Asia/Riyadh	3.0		Arab Standard Time
+108410	Riyadh	SA	Saudi Arabia	24.68773	46.72185	Asia/Riyadh	3.0		Arab Standard Time
+1880252	Singapore	SG	Singapore	1.28967	103.85007	Asia/Singapore	8.0		Singapore Standard Time
+3369157	Cape Town	ZA	South Africa	-33.92584	18.42322	Africa/Johannesburg	2.0		South Africa Standard Time
+993800	Johannesburg	ZA	South Africa	-26.20227	28.04363	Africa/Johannesburg	2.0		South Africa Standard Time
+1835848	Seoul	KR	South Korea	37.566	126.9784	Asia/Seoul	9.0		Korea Standard Time
+3128760	Barcelona	ES	Spain	41.38879	2.15899	Europe/Madrid	1.0		Romance Standard Time
+3117735	Madrid	ES	Spain	40.4165	-3.70256	Europe/Madrid	1.0		Romance Standard Time
+1248991	Colombo	LK	Sri Lanka	6.93548	79.84868	Asia/Colombo	5.5		Sri Lanka Standard Time
+2673730	Stockholm	SE	Sweden	59.32938	18.06871	Europe/Stockholm	1.0		W. Europe Standard Time
+2660646	Geneva	CH	Switzerland	46.20222	6.14569	Europe/Zurich	1.0		W. Europe Standard Time
+2657896	Zurich	CH	Switzerland	47.36667	8.55	Europe/Zurich	1.0	Zuerich|Zürich	W. Europe Standard Time
+1668341	Taipei	TW	Taiwan	25.05306	121.52639	Asia/Taipei	8.0		Taipei Standard Time
+1609350	Bangkok	TH	Thailand	13.75398	100.50144	Asia/Bangkok	7.0		SE Asia Standard Time
+2759794	Amsterdam	NL	The Netherlands	52.37403	4.88969	Europe/Amsterdam	1.0		W. Europe Standard Time
+323786	Ankara	TR	Turkey	39.91987	32.85427	Europe/Istanbul	3.0		Turkey Standard Time
+745044	Istanbul	TR	Turkey	41.01384	28.94966	Europe/Istanbul	3.0		Turkey Standard Time
+703448	Kyiv	UA	Ukraine	50.45466	30.5238	Europe/Kyiv	2.0	Kiev	FLE Standard Time
+292968	Abu Dhabi	AE	United Arab Emirates	24.45118	54.39696	Asia/Dubai	4.0		Arabian Standard Time
+292223	Dubai	AE	United Arab Emirates	25.07725	55.30927	Asia/Dubai	4.0		Arabian Standard Time
+2650225	Edinburgh	GB	United Kingdom	55.95206	-3.19648	Europe/London	0.0		GMT Standard Time
+2643743	London	GB	United Kingdom	51.50853	-0.12574	Europe/London	0.0		GMT Standard Time
+2643123	Manchester	GB	United Kingdom	53.48095	-2.23743	Europe/London	0.0		GMT Standard Time
+5879400	Anchorage	US	United States	61.21806	-149.90028	America/Anchorage	-9.0		Alaskan Standard Time
+4180439	Atlanta	US	United States	33.749	-84.38798	America/New_York	-5.0		Eastern Standard Time
+4930956	Boston	US	United States	42.35843	-71.05977	America/New_York	-5.0		Eastern Standard Time
+4887398	Chicago	US	United States	41.85003	-87.65005	America/Chicago	-6.0		Central Standard Time
+4684888	Dallas	US	United States	32.78306	-96.80667	America/Chicago	-6.0		Central Standard Time
+5419384	Denver	US	United States	39.73915	-104.9847	America/Denver	-7.0		Mountain Standard Time
+5856195	Honolulu	US	United States	21.30694	-157.85833	Pacific/Honolulu	-10.0		Hawaiian Standard Time
+4699066	Houston	US	United States	29.76328	-95.36327	America/Chicago	-6.0		Central Standard Time
+5506956	Las Vegas	US	United States	36.17497	-115.13722	America/Los_Angeles	-8.0		Pacific Standard Time
+5368361	Los Angeles	US	United States	34.05223	-118.24368	America/Los_Angeles	-8.0	LA	Pacific Standard Time
+4164138	Miami	US	United States	25.77427	-80.19366	America/New_York	-5.0		Eastern Standard Time
+5128581	New York City	US	United States	40.71427	-74.00597	America/New_York	-5.0	NYC|New York	Eastern Standard Time
+5308655	Phoenix	US	United States	33.44838	-112.07404	America/Phoenix	-7.0		US Mountain Standard Time
+5391959	San Francisco	US	United States	37.77493	-122.41942	America/Los_Angeles	-8.0		Pacific Standard Time
+5809844	Seattle	US	United States	47.60621	-122.33207	America/Los_Angeles	-8.0		Pacific Standard Time
+4140963	Washington	US	United States	38.89511	-77.03637	America/New_York	-5.0	Washington D.C.|Washington DC	Eastern Standard Time
+1581130	Hanoi	VN	Vietnam	21.0245	105.84117	Asia/Bangkok	7.0		SE Asia Standard Time
+1566083	Ho Chi Minh City	VN	Vietnam	10.82302	106.62965	Asia/Ho_Chi_Minh	7.0	Saigon	SE Asia Standard Time

@@ -14,7 +14,7 @@ namespace Molvon.Components.Fields.SignedDistances
             this.shape = shape;
             closed = shape.IsClosed;
         }
-        public MeshSdf(IReader reader) : this((Mesh)reader.CommonObject("Mesh")) { }
+        public MeshSdf(IReader reader) : this((Mesh)reader.CommonObject("Mesh")) {}
         public override void Store(IWriter writer) => writer.CommonObject("Mesh", shape);
         public override double Sample(Point3d point, out Point3d closest, bool includeClosest = true, bool signed = true)
         {

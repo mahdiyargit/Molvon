@@ -9,7 +9,7 @@ namespace Molvon.Components.Fields.SignedDistances
         private readonly Point3d shape;
         public override string Name => "Point Distance Field";
         public PointSdf(Point3d shape) => this.shape = shape;
-        public PointSdf(IReader reader) : this(reader.Point3d("Shape")) { }
+        public PointSdf(IReader reader) : this(reader.Point3d("Shape")) {}
         public override void Store(IWriter writer) => writer.Point3d("Shape", shape);
         public override double Sample(Point3d point, out Point3d closest, bool includeClosest = true, bool signed = true)
         {

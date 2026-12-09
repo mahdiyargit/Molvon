@@ -1,5 +1,5 @@
-using System;
 using System.Collections.Generic;
+using System;
 using Grasshopper2.Extensions;
 using Grasshopper2.Types.Shapes;
 using GrasshopperIO;
@@ -35,7 +35,7 @@ namespace Molvon.Components.Fields.SignedDistances
             }
             edges = lines.ToArray();
         }
-        public TubeSdf(IReader reader) : this(reader.Tube("Tube")) { }
+        public TubeSdf(IReader reader) : this(reader.Tube("Tube")) {}
         public override void Store(IWriter writer) => writer.Tube("Tube", tube);
         private static Line Edge(double r1, double z1, double r2, double z2) => new Line(new Point3d(r1, z1, 0), new Point3d(r2, z2, 0));
         public override double Sample(Point3d point, out Point3d closest, bool includeClosest = true, bool signed = true)

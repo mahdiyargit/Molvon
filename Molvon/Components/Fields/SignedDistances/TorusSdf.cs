@@ -15,7 +15,7 @@ namespace Molvon.Components.Fields.SignedDistances
             this.rail = rail;
             this.radius = radius;
         }
-        public TorusSdf(IReader reader) : this(reader.Circle("Rail"), reader.Number64("Radius")) { }
+        public TorusSdf(IReader reader) : this(reader.Circle("Rail"), reader.Number64("Radius")) {}
         public override void Store(IWriter writer) { writer.Circle("Rail", rail); writer.Number64("Radius", radius); }
         public override double Sample(Point3d point, out Point3d closest, bool includeClosest = true, bool signed = true)
         {

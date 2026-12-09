@@ -10,7 +10,7 @@ namespace Molvon.Components.Fields.SignedDistances
         private readonly Plane shape;
         public override string Name => "Plane Distance Field";
         public PlaneSdf(Plane shape) => this.shape = shape;
-        public PlaneSdf(IReader reader) : this(reader.Plane("Shape")) { }
+        public PlaneSdf(IReader reader) : this(reader.Plane("Shape")) {}
         public override void Store(IWriter writer) => writer.Plane("Shape", shape);
         public override double Sample(Point3d point, out Point3d closest, bool includeClosest = true, bool signed = true)
         {

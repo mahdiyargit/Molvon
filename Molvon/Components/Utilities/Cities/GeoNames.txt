@@ -1,0 +1,27 @@
+City Location data attribution
+
+Source: GeoNames geographical database, https://www.geonames.org/
+License: Creative Commons Attribution 4.0 International (CC BY 4.0)
+https://creativecommons.org/licenses/by/4.0/
+
+Downloaded 2026-12-07 from:
+https://download.geonames.org/export/dump/cities15000.zip
+https://download.geonames.org/export/dump/countryInfo.txt
+https://download.geonames.org/export/dump/timeZones.txt
+Schema: https://download.geonames.org/export/dump/readme.txt
+
+Changes: selected 129 city records; retained GeoNames IDs, WGS84 coordinates,
+country and IANA zone identifiers; joined country names and timeZones.txt rawOffset
+(standard offset independent of seasonal DST); selected readable English labels
+and added common spelling aliases. Coordinates represent a city reference point,
+not a particular address. The city and offset catalog is an offline snapshot.
+No runtime web requests or API key are used. The component returns the bundled
+standard UTC offset; it does not perform date conversion or daylight-saving lookup.
+IANA and Windows time-zone identifiers remain in the source data but are not used
+by this component.
+
+The source provides data as is, without warranty of accuracy, timeliness or
+completeness. Time-zone laws may change; refresh the bundled data as needed.
+For example, the current snapshot gives Edmonton UTC-6 after Alberta's 2026
+transition to permanent Alberta Time; older standard-time tables may show -7.
+Reference: https://www.alberta.ca/albertas-new-time-system-abt

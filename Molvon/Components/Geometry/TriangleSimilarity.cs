@@ -1,18 +1,18 @@
+using System.Collections.Generic;
+using System;
 using Grasshopper2.Components;
-using Grasshopper2.Parameters;
 using Grasshopper2.Parameters.Standard;
+using Grasshopper2.Parameters;
 using Grasshopper2.Types.Numeric;
 using Grasshopper2.Types.Shapes;
 using Grasshopper2.UI;
 using GrasshopperIO;
-using System;
-using System.Collections.Generic;
-namespace Molvon.Components.Curves
+namespace Molvon.Components.Geometry
 {
     [IoId("0b1bc7a4-5c23-465d-9608-f494fd4feaf8")]
     public sealed class TriangleSimilarity : Component, IPinCushion
     {
-        public TriangleSimilarity() : base(new Nomen("Triangle Similarity", "Test two triangles for similarity and congruence.", "Molvon", "Curve")) {}
+        public TriangleSimilarity() : base(new Nomen("Triangle Similarity", "Test two triangles for similarity and congruence.", "Molvon", "Geometry")) {}
         public TriangleSimilarity(IReader reader) : base(reader) {}
         IEnumerable<Guid> IPinCushion.SupportedPins
         {

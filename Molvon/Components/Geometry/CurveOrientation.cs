@@ -1,19 +1,14 @@
 using Grasshopper2.Components;
-using Grasshopper2.Doc;
 using Grasshopper2.Parameters.Standard;
 using Grasshopper2.UI;
 using GrasshopperIO;
-using Rhino.Collections;
 using Rhino.Geometry;
-using Rhino.Geometry.Intersect;
-using System;
-
-namespace Molvon.Components.Curves
+namespace Molvon.Components.Geometry
 {
     [IoId("d90177eb-a663-4a29-b960-7825ea6e81b8")]
     public sealed class CurveOrientation : Component
     {
-        public CurveOrientation() : base(new Nomen("Curve Orientation", "Determine the orientation of a closed planar curve.", "Molvon", "Curve")) {}
+        public CurveOrientation() : base(new Nomen("Curve Orientation", "Determine the orientation of a closed planar curve.", "Molvon", "Geometry")) {}
         public CurveOrientation(IReader reader) : base(reader) {}
         protected override void AddInputs(InputAdder inputs)
         {

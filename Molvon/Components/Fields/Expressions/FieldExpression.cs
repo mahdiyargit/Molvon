@@ -1,8 +1,8 @@
 using System;
 using Grasshopper2.Components;
 using Grasshopper2.Extensions;
-using Grasshopper2.Parameters;
 using Grasshopper2.Parameters.Standard;
+using Grasshopper2.Parameters;
 using Grasshopper2.Types.Fields;
 using Grasshopper2.UI;
 using Grasshopper2.Undo;
@@ -14,8 +14,8 @@ namespace Molvon.Components.Fields.Expressions
     [IoId("d7340170-a89d-4edc-9217-e0df167563d5")]
     public sealed class FieldExpression : Component
     {
-        public FieldExpression() : base(new Nomen("Expression Field", "Apply an expression to the scalar values of fields.", "Molvon", "Field")) { }
-        public FieldExpression(IReader reader) : base(reader) { }
+        public FieldExpression() : base(new Nomen("Expression Field", "Apply an expression to the scalar values of fields.", "Molvon", "Field")) {}
+        public FieldExpression(IReader reader) : base(reader) {}
         protected override void AddInputs(InputAdder inputs)
         {
             inputs.AddText("Expression", "Ex", "Expression to evaluate.").Set("max(b,-a)");

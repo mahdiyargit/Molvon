@@ -9,8 +9,8 @@ namespace Molvon.Components.Fields.SignedDistances
     [IoId("12094dd3-583a-4e78-b71a-aeac73c427ce")]
     public sealed class SignedDistanceField : Component
     {
-        public SignedDistanceField() : base(new Nomen("Signed Distance Field", "Create a signed distance field from a shape.", "Molvon", "Field")) { }
-        public SignedDistanceField(IReader reader) : base(reader) { }
+        public SignedDistanceField() : base(new Nomen("Signed Distance Field", "Create a signed distance field from a shape.", "Molvon", "Field")) {}
+        public SignedDistanceField(IReader reader) : base(reader) {}
         protected override void AddInputs(InputAdder inputs)
         {
             inputs.AddGeneric("Shape", "Sh", "Shape to measure distances to. Allowed types are point, curve, plane, sphere, tube, box, surface and mesh.");

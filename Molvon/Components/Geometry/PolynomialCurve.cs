@@ -1,16 +1,16 @@
 using System;
 using Grasshopper2.Components;
-using Grasshopper2.Types.Functions;
 using Grasshopper2.Types.Functions.Standard;
+using Grasshopper2.Types.Functions;
 using Grasshopper2.UI;
 using GrasshopperIO;
 using Rhino.Geometry;
-namespace Molvon.Components.Curves
+namespace Molvon.Components.Geometry
 {
     [IoId("1c5fa6a1-b6f4-49c1-ad4b-965948fd186e")]
     public sealed class PolynomialCurve : Component
     {
-        public PolynomialCurve() : base(new Nomen("Curve From Polynomial", "Create a planar curve from a polynomial function.", "Molvon", "Curve")) {}
+        public PolynomialCurve() : base(new Nomen("Curve From Polynomial", "Create a planar curve from a polynomial function.", "Molvon", "Geometry")) {}
         public PolynomialCurve(IReader reader) : base(reader) {}
         protected override void AddInputs(InputAdder inputs)
         {

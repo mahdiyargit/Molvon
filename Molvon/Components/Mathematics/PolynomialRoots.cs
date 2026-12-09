@@ -2,12 +2,11 @@ using System.Linq;
 using Grasshopper2.Components;
 using Grasshopper2.Data;
 using Grasshopper2.Parameters;
-using Grasshopper2.Types.Functions;
 using Grasshopper2.Types.Functions.Standard;
+using Grasshopper2.Types.Functions;
 using Grasshopper2.UI;
 using GrasshopperIO;
 using MathNet.Numerics;
-
 namespace Molvon.Components.Mathematics
 {
     [IoId("5eb1f3c7-7529-4bdb-b870-94879267cdb0")]
@@ -15,8 +14,7 @@ namespace Molvon.Components.Mathematics
     {
         public PolynomialRoots() : base(new Nomen("Polynomial Roots", "Compute the real and complex roots of a polynomial.", "Molvon", "Math")) {}
         public PolynomialRoots(IReader reader) : base(reader) {}
-        protected override void AddInputs(InputAdder inputs) =>
-            inputs.AddFunction("Polynomial Function", "Fp", "Polynomial function.").Set(new PolynomialFunction(-4, 3, 2));
+        protected override void AddInputs(InputAdder inputs) => inputs.AddFunction("Polynomial Function", "Fp", "Polynomial function.").Set(new PolynomialFunction(-4, 3, 2));
         protected override void AddOutputs(OutputAdder outputs)
         {
             outputs.AddNumber("Real roots", "Re", "All the real roots of the polynomial.", Access.Twig);

@@ -1,7 +1,7 @@
 using System;
 using Grasshopper2.Extensions;
-using Grasshopper2.Types.Fields;
 using Grasshopper2.Types.Fields.Standard;
+using Grasshopper2.Types.Fields;
 using GrasshopperIO;
 using Rhino.Geometry;
 namespace Molvon.Components.Fields.SignedDistances
@@ -26,7 +26,7 @@ namespace Molvon.Components.Fields.SignedDistances
             this.source = source ?? throw new ArgumentNullException(nameof(source));
             this.offset = offset ?? throw new ArgumentNullException(nameof(offset));
         }
-        public ShellField(IReader reader) : this(reader.Storable<SdfField>("Source"), reader.Storable<Field>("Offset")) { }
+        public ShellField(IReader reader) : this(reader.Storable<SdfField>("Source"), reader.Storable<Field>("Offset")) {}
         public override void Store(IWriter writer) { writer.Storable("Source", source); writer.Storable("Offset", offset); }
         public override double ScalarAt(Point3d point)
         {
