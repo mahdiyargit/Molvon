@@ -3,7 +3,7 @@
     <TargetFrameworks>net8.0;net48</TargetFrameworks>
     <EnableDynamicLoading>true</EnableDynamicLoading>
     <TargetExt>.rhp</TargetExt>
-    <Version>0.2.0</Version>
+    <Version>0.3.0</Version>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
     <Title>Molvon</Title>
     <Company>Mahdiyar</Company>
@@ -20,7 +20,6 @@
   <ItemGroup>
     <EmbeddedResource Include="Components\Utilities\Cities\Cities.tsv" />
     <None Update="Components\Utilities\Cities\GeoNames.txt" TargetPath="Data\GeoNames.txt" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
-    <None Update="Components\Utilities\Cities\CityLocation.spec" TargetPath="Documentation\English\Specs\CityLocation.spec" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
   </ItemGroup>
   <Target Name="BuildYakPackage" AfterTargets="DispatchToInnerBuilds" Condition="'$(BuildYakPackage)' == 'true'">
     <PropertyGroup>
@@ -32,7 +31,7 @@
     <RemoveDir Directories="$(YakDirectory)" />
     <MakeDir Directories="$(YakDirectory)" />
     <ItemGroup>
-      <YakPayload Include="$(OutputPath)**/*.rhp;$(OutputPath)**/*.dll;$(OutputPath)**/*.json;$(OutputPath)**/*.spec;$(OutputPath)**/*.txt" />
+      <YakPayload Include="$(OutputPath)**/*.rhp;$(OutputPath)**/*.dll;$(OutputPath)**/*.json;$(OutputPath)**/*.txt" />
     </ItemGroup>
     <Copy SourceFiles="@(YakPayload)" DestinationFiles="@(YakPayload->'$(YakDirectory)/%(RecursiveDir)%(Filename)%(Extension)')" />
     <Copy SourceFiles="$(MSBuildProjectDirectory)/../manifest.yml;$(MSBuildProjectDirectory)/../LICENSE" DestinationFolder="$(YakDirectory)" />
